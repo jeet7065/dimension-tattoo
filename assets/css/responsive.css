@@ -1,0 +1,170 @@
+/* ==========================================================================
+   DIMENSION TATTOO — Intentional Responsive Architecture
+   Targets: 1920px, 1440px, 1024px, 768px, 390px, 375px
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+    .dt-service-row {
+        grid-template-columns: 56px minmax(0, 1fr) minmax(0, 1.1fr) 110px;
+    }
+    .dt-service-action {
+        display: none;
+    }
+    .dt-preview-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1024px) {
+    .dt-nav,
+    .dt-btn-header {
+        display: none;
+    }
+    .dt-menu-toggle {
+        display: flex;
+    }
+    .dt-hero-inner {
+        grid-template-columns: minmax(0, 1fr);
+        padding-top: 1.5rem;
+    }
+    .dt-hero-visual {
+        max-width: 420px;
+    }
+    .dt-intro-grid,
+    .dt-owner-grid,
+    .dt-cta-grid,
+    .dt-contact-grid,
+    .dt-page-hero-grid,
+    .dt-footer-top,
+    .dt-service-detail {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .dt-intro-left {
+        position: static;
+    }
+    .dt-service-detail:nth-child(even) .dt-service-detail-media {
+        order: 0;
+    }
+    .dt-video-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .dt-video-grid .dt-video-card:first-child {
+        grid-column: span 2;
+        max-width: 440px;
+        width: 100%;
+        justify-self: center;
+    }
+    .dt-editorial-grid .dt-work-card:nth-child(n) {
+        grid-column: span 6;
+    }
+    .dt-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .dt-studio-lead,
+    .dt-studio-wide,
+    .dt-studio-grid .dt-studio-sub:nth-of-type(3),
+    .dt-studio-grid .dt-studio-sub:nth-of-type(4) {
+        grid-column: span 6;
+        grid-row: auto;
+    }
+    .dt-studio-lead .dt-studio-media,
+    .dt-studio-wide .dt-studio-media,
+    .dt-studio-sub .dt-studio-media {
+        aspect-ratio: 3 / 4;
+    }
+}
+
+@media (max-width: 768px) {
+    .dt-studio-lead,
+    .dt-studio-wide,
+    .dt-studio-grid .dt-studio-sub:nth-of-type(3),
+    .dt-studio-grid .dt-studio-sub:nth-of-type(4) {
+        grid-column: span 12;
+    }
+    :root {
+        --header-h: 68px;
+    }
+    .dt-section-head {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.25rem;
+    }
+    .dt-intro-highlights {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .dt-service-row {
+        grid-template-columns: 44px minmax(0, 1fr);
+        gap: 0.75rem 1rem;
+    }
+    .dt-service-desc,
+    .dt-service-thumb {
+        grid-column: 2;
+    }
+    .dt-service-thumb {
+        width: 100%;
+        max-width: 220px;
+        margin-top: 0.5rem;
+    }
+    .dt-video-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .dt-video-grid .dt-video-card:first-child {
+        grid-column: span 1;
+        max-width: none;
+    }
+    .dt-editorial-grid .dt-work-card:nth-child(n),
+    .dt-gallery-grid,
+    .dt-preview-grid {
+        grid-column: span 12;
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .dt-editorial-grid .dt-work-card:nth-child(2) .dt-work-media,
+    .dt-editorial-grid .dt-work-card:nth-child(6) .dt-work-media,
+    .dt-editorial-grid .dt-work-card:nth-child(7) .dt-work-media {
+        aspect-ratio: 4 / 5;
+    }
+    .dt-footer-cols {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2.25rem;
+    }
+    .dt-field-row {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .dt-steps-bar {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.4rem;
+    }
+    .dt-step-indicator strong {
+        font-size: 0.76rem;
+    }
+    .dt-lightbox-nav {
+        width: 42px;
+        height: 42px;
+        top: auto;
+        bottom: 1rem;
+        transform: none;
+    }
+    .dt-lightbox-prev { left: 1rem; }
+    .dt-lightbox-next { right: 1rem; }
+}
+
+@media (max-width: 430px) {
+    .dt-brand-wordmark {
+        font-size: 0.92rem;
+    }
+    .dt-hero-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .dt-hero-actions .dt-btn,
+    .dt-cta-buttons .dt-btn {
+        width: 100%;
+    }
+    .dt-form-nav {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+    .dt-form-nav .dt-btn {
+        width: 100%;
+    }
+}

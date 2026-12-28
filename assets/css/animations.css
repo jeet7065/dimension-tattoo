@@ -1,0 +1,39 @@
+/* ==========================================================================
+   DIMENSION TATTOO — Motion & Animation States
+   Progressive enhancement + strict prefers-reduced-motion support
+   ========================================================================== */
+
+@keyframes dtLoadBar {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+}
+
+@keyframes dtMarquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+/* Clip-path reveal helper controlled by GSAP ScrollTrigger */
+.dt-clip-reveal {
+    clip-path: inset(0 0 0 0);
+}
+
+/* Accessibility: disable non-essential motion cleanly */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .dt-marquee-track {
+        animation: none !important;
+    }
+
+    .dt-preloader {
+        display: none !important;
+    }
+}

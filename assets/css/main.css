@@ -1,0 +1,322 @@
+/* ==========================================================================
+   DIMENSION TATTOO — Core Design System & Tokens
+   Monochrome Editorial Brutalism: ~50% Black / ~45% White / ~5% #FF3503 Accent
+   ========================================================================== */
+
+:root {
+    --black: #080808;
+    --black-soft: #111111;
+    --black-elev: #161616;
+    --white: #ffffff;
+    --white-soft: #f4f4f2;
+    --accent: #ff3503;
+
+    --ink-on-dark: #ffffff;
+    --ink-muted-dark: rgba(255, 255, 255, 0.64);
+    --line-dark: rgba(255, 255, 255, 0.16);
+
+    --ink-on-light: #080808;
+    --ink-muted-light: rgba(8, 8, 8, 0.62);
+    --line-light: rgba(8, 8, 8, 0.16);
+
+    --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+    --font-heading: 'Oswald', 'Arial Narrow', sans-serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'Space Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --container: 1480px;
+    --gutter: clamp(1.25rem, 3.5vw, 3.5rem);
+    --header-h: 78px;
+
+    --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-sharp: cubic-bezier(0.7, 0, 0.2, 1);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    background: var(--black);
+    color: var(--white);
+    font-size: 16px;
+    scroll-behavior: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    margin: 0;
+    background: var(--black);
+    color: var(--white);
+    font-family: var(--font-body);
+    font-weight: 400;
+    line-height: 1.6;
+    overflow-x: clip;
+}
+
+body.is-locked {
+    overflow: hidden;
+}
+
+img,
+video,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    background: none;
+    border: 0;
+    padding: 0;
+}
+
+ul,
+ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+figure {
+    margin: 0;
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: fixed;
+    left: -9999px;
+    top: 0;
+    z-index: 9999;
+    background: var(--accent);
+    color: var(--white);
+    padding: 0.75rem 1.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+.skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+}
+
+/* Typography Utilities */
+.font-display { font-family: var(--font-display); }
+.font-oswald  { font-family: var(--font-heading); }
+.font-mono    { font-family: var(--font-mono); }
+
+.dt-display-hero {
+    font-family: var(--font-display);
+    font-size: clamp(3.6rem, 11vw, 10.6rem);
+    line-height: 0.88;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    margin: 0;
+    font-weight: 400;
+}
+
+.dt-display-xl {
+    font-family: var(--font-display);
+    font-size: clamp(2.8rem, 7.6vw, 7rem);
+    line-height: 0.91;
+    letter-spacing: -0.005em;
+    text-transform: uppercase;
+    margin: 0;
+    font-weight: 400;
+}
+
+.dt-display-lg {
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 5.2vw, 4.75rem);
+    line-height: 0.94;
+    text-transform: uppercase;
+    margin: 0;
+    font-weight: 400;
+}
+
+.dt-heading-md {
+    font-family: var(--font-heading);
+    font-size: clamp(1.35rem, 2.2vw, 2rem);
+    line-height: 1.08;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin: 0;
+}
+
+.dt-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.dt-accent-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: var(--accent);
+    flex-shrink: 0;
+}
+
+.dt-accent-text {
+    color: var(--accent);
+}
+
+.dt-lead {
+    font-size: clamp(1.05rem, 1.65vw, 1.38rem);
+    line-height: 1.55;
+    font-weight: 300;
+    margin: 0;
+}
+
+/* Containers & Sections */
+.dt-container {
+    width: 100%;
+    max-width: var(--container);
+    margin: 0 auto;
+    padding-inline: var(--gutter);
+}
+
+.dt-section {
+    position: relative;
+    padding-block: clamp(4.5rem, 8.5vw, 8.5rem);
+}
+
+.dt-section-dark {
+    background-color: var(--black);
+    color: var(--ink-on-dark);
+}
+
+.dt-section-light {
+    background: var(--white);
+    color: var(--ink-on-light);
+}
+
+.dt-section-light .dt-eyebrow {
+    color: var(--ink-on-light);
+}
+
+.dt-section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+    padding-bottom: clamp(2rem, 3.5vw, 3rem);
+    margin-bottom: clamp(2rem, 4vw, 3.5rem);
+    border-bottom: 1px solid var(--line-dark);
+}
+
+.dt-section-light .dt-section-head {
+    border-bottom-color: var(--line-light);
+}
+
+.dt-section-head-left {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+/* Page Sub-Hero (About / Services / Gallery / Contact) */
+.dt-page-hero {
+    padding-top: calc(var(--header-h) + clamp(3rem, 6vw, 6rem));
+    padding-bottom: clamp(2.5rem, 5vw, 4.5rem);
+    border-bottom: 1px solid var(--line-dark);
+    background: var(--black);
+    color: var(--white);
+}
+
+.dt-page-hero-light {
+    background: var(--white);
+    color: var(--black);
+    border-bottom-color: var(--line-light);
+}
+
+.dt-page-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.8fr);
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: end;
+}
+
+.dt-page-hero-note {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    max-width: 40ch;
+    margin: 0;
+    color: var(--ink-muted-dark);
+}
+
+.dt-page-hero-light .dt-page-hero-note {
+    color: var(--ink-muted-light);
+}
+
+/* Subtle Grain Texture Overlay (Pure CSS, Zero Asset Weight) */
+.dt-grain {
+    position: relative;
+}
+.dt-grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.035;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.8) 0.5px, transparent 0.5px);
+    background-size: 3px 3px;
+}
+
+/* Subtle Architectural Grid Lines Overlay (Dark Sections / Footer) */
+.dt-grid-bg {
+    position: relative;
+    background-color: var(--black);
+    background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.16) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+    background-size: 64px 64px;
+    background-position: top center;
+}
+.dt-grid-bg > .dt-container {
+    position: relative;
+    z-index: 1;
+}
+
+.dt-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}

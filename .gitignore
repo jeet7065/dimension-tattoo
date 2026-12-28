@@ -1,0 +1,16 @@
+# Secrets & environment config (NEVER commit!)
+.env
+.env.local
+.env.*.local
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+error_log
+.vscode/
+.idea/
+
+# Original raw backup folder (site serves optimized files from assets/)
+photos-and-videos/

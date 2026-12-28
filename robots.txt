@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /app/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /vendor/
+Disallow: /photos-and-videos/
+Disallow: /public/booking-submit.php
+
+Sitemap: https://dimensiontattoo.example/sitemap.xml
