@@ -471,6 +471,17 @@
 .dt-hero-frame:hover img {
     transform: scale(1.04);
 }
+.dt-hero-frame-cutout {
+    aspect-ratio: 3 / 4;
+    background: transparent;
+}
+.dt-hero-frame-cutout::after {
+    background: linear-gradient(to bottom, transparent 78%, var(--black) 100%);
+}
+.dt-hero-frame-cutout img {
+    object-fit: contain;
+    object-position: center bottom;
+}
 .dt-hero-caption {
     margin-top: 0.85rem;
     display: flex;

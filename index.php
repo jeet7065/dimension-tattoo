@@ -53,12 +53,12 @@ $videos = $portfolioConfig['videos'];
         </div>
 
         <div class="dt-hero-visual">
-            <div class="dt-hero-frame">
-                <img src="<?= dt_e(dt_asset('assets/images/hero-banner.jpg')) ?>" alt="Black and grey realistic warrior and skull full sleeve tattoo by Dimension Tattoo" width="1654" height="2000" fetchpriority="high" style="object-position: center 15%;">
+            <div class="dt-hero-frame dt-hero-frame-cutout">
+                <img src="<?= dt_e(dt_asset('assets/images/hero-banner.png')) ?>" alt="Flowing fine line botanical vine full back tattoo by Dimension Tattoo" width="346" height="461" fetchpriority="high">
             </div>
             <div class="dt-hero-caption">
-                <span>FEATURED / 05</span>
-                <span>VALKYRIE &amp; SKULL SLEEVE</span>
+                <span>FEATURED / 26</span>
+                <span>BOTANICAL VINE &mdash; FULL BACK</span>
             </div>
         </div>
     </div>
