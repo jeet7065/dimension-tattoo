@@ -98,7 +98,7 @@ $videos = $portfolioConfig['videos'];
 
                 <div class="dt-intro-stat-row">
                     <div class="dt-intro-stat">
-                        <strong>23</strong>
+                        <strong><?= sprintf('%02d', count($works)) ?></strong>
                         <span>CURATED PIECES</span>
                     </div>
                     <div class="dt-intro-stat">
@@ -142,7 +142,7 @@ $videos = $portfolioConfig['videos'];
                 <h2 id="featured-heading" class="dt-display-xl dt-reveal-text">INK THAT<br>SPEAKS LOUD.</h2>
             </div>
             <a href="<?= dt_e(dt_url('pages/gallery.php')) ?>" class="dt-btn dt-btn-outline-light">
-                VIEW ALL 23 WORKS
+                VIEW ALL <?= count($works) ?> WORKS
             </a>
         </div>
 

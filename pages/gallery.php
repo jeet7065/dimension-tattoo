@@ -30,7 +30,7 @@ foreach ($categories as $slug => $label) {
             </div>
             <div>
                 <p class="dt-page-hero-note">
-                    23 real tattoo photographs from Dimension Tattoo. Filter by style or click any piece to inspect it full-screen.
+                    <?= count($works) ?> real tattoo photographs from Dimension Tattoo. Filter by style or click any piece to inspect it full-screen.
                 </p>
                 <div class="font-mono" id="dtGalleryCount" style="margin-top:1rem; font-size:0.72rem; letter-spacing:0.14em; color:var(--accent);">
                     <?= sprintf('%02d WORKS', count($works)) ?>
