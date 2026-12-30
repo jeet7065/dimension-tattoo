@@ -40,13 +40,13 @@ $videos = $portfolioConfig['videos'];
             </p>
 
             <div class="dt-hero-actions" data-hero-fade>
-                <a href="<?= dt_e(dt_url('pages/contact.php#booking')) ?>" class="dt-btn dt-btn-accent dt-btn-lg">
+                <a href="<?= dt_e(dt_url('contact#booking')) ?>" class="dt-btn dt-btn-accent dt-btn-lg">
                     <span>BOOK A SESSION</span>
                     <svg width="15" height="15" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                         <path d="M1 13L13 1M13 1H4M13 1V10" stroke="currentColor" stroke-width="1.6"/>
                     </svg>
                 </a>
-                <a href="<?= dt_e(dt_url('pages/gallery.php')) ?>" class="dt-btn dt-btn-outline-light dt-btn-lg">
+                <a href="<?= dt_e(dt_url('gallery')) ?>" class="dt-btn dt-btn-outline-light dt-btn-lg">
                     EXPLORE WORK
                 </a>
             </div>
@@ -126,7 +126,7 @@ $videos = $portfolioConfig['videos'];
                 </div>
 
                 <div>
-                    <a href="<?= dt_e(dt_url('pages/about.php')) ?>" class="dt-inline-link">READ MORE ABOUT DIMENSION TATTOO ↗</a>
+                    <a href="<?= dt_e(dt_url('about')) ?>" class="dt-inline-link">READ MORE ABOUT DIMENSION TATTOO ↗</a>
                 </div>
             </div>
         </div>
@@ -141,7 +141,7 @@ $videos = $portfolioConfig['videos'];
                 <span class="dt-eyebrow"><span class="dt-accent-dot"></span>03 / SELECTED WORKS</span>
                 <h2 id="featured-heading" class="dt-display-xl dt-reveal-text">INK THAT<br>SPEAKS LOUD.</h2>
             </div>
-            <a href="<?= dt_e(dt_url('pages/gallery.php')) ?>" class="dt-btn dt-btn-outline-light">
+            <a href="<?= dt_e(dt_url('gallery')) ?>" class="dt-btn dt-btn-outline-light">
                 VIEW ALL <?= count($works) ?> WORKS
             </a>
         </div>
@@ -188,14 +188,14 @@ $videos = $portfolioConfig['videos'];
                 <span class="dt-eyebrow"><span class="dt-accent-dot"></span>04 / DISCIPLINES</span>
                 <h2 id="services-heading" class="dt-display-xl dt-reveal-text">SERVICES &amp;<br>STYLES.</h2>
             </div>
-            <a href="<?= dt_e(dt_url('pages/services.php')) ?>" class="dt-btn dt-btn-dark">
+            <a href="<?= dt_e(dt_url('services')) ?>" class="dt-btn dt-btn-dark">
                 EXPLORE SERVICES
             </a>
         </div>
 
         <div class="dt-services-list">
             <?php foreach ($services as $service): ?>
-            <a href="<?= dt_e(dt_url('pages/gallery.php?category=' . urlencode($service['filter']))) ?>" class="dt-service-row">
+            <a href="<?= dt_e(dt_url('gallery?category=' . urlencode($service['filter']))) ?>" class="dt-service-row">
                 <span class="dt-service-num"><?= dt_e($service['number']) ?></span>
                 <h3 class="dt-service-title"><?= dt_e($service['title']) ?></h3>
                 <p class="dt-service-desc"><?= dt_e($service['description']) ?></p>
@@ -250,7 +250,7 @@ $videos = $portfolioConfig['videos'];
                 </div>
 
                 <div>
-                    <a href="<?= dt_e(dt_url('pages/about.php')) ?>" class="dt-btn dt-btn-light">ABOUT THE STUDIO</a>
+                    <a href="<?= dt_e(dt_url('about')) ?>" class="dt-btn dt-btn-light">ABOUT THE STUDIO</a>
                 </div>
             </div>
         </div>
@@ -312,7 +312,7 @@ include __DIR__ . '/includes/studio-showcase.php';
                 <span class="dt-eyebrow"><span class="dt-accent-dot"></span>08 / ARCHIVE PREVIEW</span>
                 <h2 id="preview-heading" class="dt-display-lg dt-reveal-text">MORE FROM THE PORTFOLIO.</h2>
             </div>
-            <a href="<?= dt_e(dt_url('pages/gallery.php')) ?>" class="dt-btn dt-btn-dark">
+            <a href="<?= dt_e(dt_url('gallery')) ?>" class="dt-btn dt-btn-dark">
                 OPEN FULL GALLERY
             </a>
         </div>

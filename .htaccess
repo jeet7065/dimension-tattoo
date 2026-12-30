@@ -1,13 +1,24 @@
-# Dimension Tattoo — Apache Security & Performance Rules (Bluehost / XAMPP compatible)
-Options -Indexes
+# Dimension Tattoo — Apache Security, Clean URLs & Performance Rules (Render / Bluehost / XAMPP)
+Options -Indexes -MultiViews
 ServerSignature Off
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
     # Block direct web access to private directories and sensitive files
-    RewriteRule ^(\.env|composer\.(json|lock)|README\.md)$ - [F,L,NC]
+    RewriteRule ^(\.env|composer\.(json|lock)|README\.md|Dockerfile)$ - [F,L,NC]
     RewriteRule ^(app|config|includes|vendor|photos-and-videos)(/|$) - [F,L,NC]
+
+    # 301 redirect direct /index.php requests to root /
+    RewriteCond %{THE_REQUEST} \s/+(?:[^?\s]*/)?index\.php(?:[\s?]|$) [NC]
+    RewriteRule ^index\.php$ ./ [R=301,L,NE]
+
+    # 301 redirect /pages/<slug>.php requests to clean /<slug>
+    RewriteCond %{THE_REQUEST} \s/+(.*/)?pages/(about|services|gallery|contact)\.php(?:[\s?]|$) [NC]
+    RewriteRule ^pages/(about|services|gallery|contact)\.php$ /%1%2 [R=301,L,NE]
+
+    # Internally route clean slugs to /pages/<slug>.php (supports optional trailing slash & query strings)
+    RewriteRule ^(about|services|gallery|contact)/?$ pages/$1.php [L,QSA,NC]
 </IfModule>
 
 <IfModule mod_headers.c>

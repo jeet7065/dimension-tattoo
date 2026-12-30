@@ -21,7 +21,7 @@ $ctaSubcopy = $ctaSubcopy ?? 'Send your concept, placement, and reference images
             <div class="dt-cta-display">
                 <h2 id="cta-heading" class="dt-display-xl dt-reveal-text"><?= $ctaHeadline ?></h2>
                 <div class="dt-cta-buttons">
-                    <a href="<?= dt_e(dt_url('pages/contact.php#booking')) ?>" class="dt-btn dt-btn-accent dt-btn-lg">
+                    <a href="<?= dt_e(dt_url('contact#booking')) ?>" class="dt-btn dt-btn-accent dt-btn-lg">
                         <span>BOOK A SESSION</span>
                         <svg width="16" height="16" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                             <path d="M1 13L13 1M13 1H4M13 1V10" stroke="currentColor" stroke-width="1.6"/>

@@ -7,7 +7,7 @@ $csrfToken = dt_csrf_token();
 $currentPage = 'contact';
 $pageTitle = 'Contact & Book a Session — Dimension Tattoo';
 $pageDescription = 'Request a tattoo session at Dimension Tattoo. Send your concept, placement, size, and reference images directly to our studio email — or chat on WhatsApp.';
-$canonicalPath = 'pages/contact.php';
+$canonicalPath = 'contact';
 
 include dirname(__DIR__) . '/includes/header.php';
 $waPrimary = dt_whatsapp_url($appConfig['phones'][0]['whatsapp']);

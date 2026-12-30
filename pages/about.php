@@ -4,7 +4,7 @@ declare(strict_types=1);
 $currentPage = 'about';
 $pageTitle = 'About — Dimension Tattoo';
 $pageDescription = 'Learn about Dimension Tattoo and founder Karan Singh — custom realistic, fine line, and linework tattoos crafted with precision and clean hygiene practices.';
-$canonicalPath = 'pages/about.php';
+$canonicalPath = 'about';
 
 include dirname(__DIR__) . '/includes/header.php';
 ?>
@@ -86,8 +86,8 @@ include dirname(__DIR__) . '/includes/header.php';
                 </div>
 
                 <div style="display:flex; flex-wrap:wrap; gap:1rem; padding-top:0.5rem;">
-                    <a href="<?= dt_e(dt_url('pages/gallery.php')) ?>" class="dt-btn dt-btn-light">VIEW OUR WORK</a>
-                    <a href="<?= dt_e(dt_url('pages/contact.php#booking')) ?>" class="dt-btn dt-btn-accent">BOOK A SESSION</a>
+                    <a href="<?= dt_e(dt_url('gallery')) ?>" class="dt-btn dt-btn-light">VIEW OUR WORK</a>
+                    <a href="<?= dt_e(dt_url('contact#booking')) ?>" class="dt-btn dt-btn-accent">BOOK A SESSION</a>
                 </div>
             </div>
         </div>

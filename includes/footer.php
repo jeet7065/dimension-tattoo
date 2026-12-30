@@ -28,7 +28,7 @@ declare(strict_types=1);
         <div class="dt-container">
             <div class="dt-footer-top">
                 <div class="dt-footer-brand">
-                    <a href="<?= dt_e(dt_url('index.php')) ?>" class="dt-brand dt-brand-lg">
+                    <a href="<?= dt_e(dt_url('')) ?>" class="dt-brand dt-brand-lg">
                         <img src="<?= dt_e(dt_asset('assets/images/logo.png')) ?>" alt="Dimension Tattoo logo" class="dt-brand-logo" width="48" height="42">
                         <span class="dt-brand-wordmark">DIMENSION <span>TATTOO</span></span>
                     </a>
@@ -39,22 +39,22 @@ declare(strict_types=1);
                     <div class="dt-footer-col">
                         <h3 class="dt-footer-heading font-mono">NAVIGATION</h3>
                         <ul>
-                            <li><a href="<?= dt_e(dt_url('index.php')) ?>">Home</a></li>
-                            <li><a href="<?= dt_e(dt_url('pages/about.php')) ?>">About</a></li>
-                            <li><a href="<?= dt_e(dt_url('pages/services.php')) ?>">Services</a></li>
-                            <li><a href="<?= dt_e(dt_url('pages/gallery.php')) ?>">Our Work</a></li>
-                            <li><a href="<?= dt_e(dt_url('pages/contact.php')) ?>">Contact / Book</a></li>
+                            <li><a href="<?= dt_e(dt_url('')) ?>">Home</a></li>
+                            <li><a href="<?= dt_e(dt_url('about')) ?>">About</a></li>
+                            <li><a href="<?= dt_e(dt_url('services')) ?>">Services</a></li>
+                            <li><a href="<?= dt_e(dt_url('gallery')) ?>">Our Work</a></li>
+                            <li><a href="<?= dt_e(dt_url('contact')) ?>">Contact / Book</a></li>
                         </ul>
                     </div>
 
                     <div class="dt-footer-col">
                         <h3 class="dt-footer-heading font-mono">DISCIPLINES</h3>
                         <ul>
-                            <li><a href="<?= dt_e(dt_url('pages/gallery.php?category=realism')) ?>">Realistic Tattoos</a></li>
-                            <li><a href="<?= dt_e(dt_url('pages/gallery.php?category=black-grey')) ?>">Black &amp; Grey</a></li>
-                            <li><a href="<?= dt_e(dt_url('pages/gallery.php?category=fine-line')) ?>">Fine Line</a></li>
-                            <li><a href="<?= dt_e(dt_url('pages/gallery.php?category=geometric')) ?>">Geometric &amp; Linework</a></li>
-                            <li><a href="<?= dt_e(dt_url('pages/gallery.php?category=religious')) ?>">Religious &amp; Spiritual</a></li>
+                            <li><a href="<?= dt_e(dt_url('gallery?category=realism')) ?>">Realistic Tattoos</a></li>
+                            <li><a href="<?= dt_e(dt_url('gallery?category=black-grey')) ?>">Black &amp; Grey</a></li>
+                            <li><a href="<?= dt_e(dt_url('gallery?category=fine-line')) ?>">Fine Line</a></li>
+                            <li><a href="<?= dt_e(dt_url('gallery?category=geometric')) ?>">Geometric &amp; Linework</a></li>
+                            <li><a href="<?= dt_e(dt_url('gallery?category=religious')) ?>">Religious &amp; Spiritual</a></li>
                         </ul>
                     </div>
 

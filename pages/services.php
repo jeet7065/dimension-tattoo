@@ -4,7 +4,7 @@ declare(strict_types=1);
 $currentPage = 'services';
 $pageTitle = 'Services & Tattoo Styles — Dimension Tattoo';
 $pageDescription = 'Explore tattoo styles supported by real portfolio work at Dimension Tattoo: Realistic, Black & Grey, Fine Line, Religious, Geometric, Minimal, and Custom designs.';
-$canonicalPath = 'pages/services.php';
+$canonicalPath = 'services';
 
 include dirname(__DIR__) . '/includes/header.php';
 $services = $portfolioConfig['services'];
@@ -41,10 +41,10 @@ $services = $portfolioConfig['services'];
                     <p><?= dt_e($service['description']) ?></p>
 
                     <div class="dt-service-detail-actions">
-                        <a href="<?= dt_e(dt_url('pages/contact.php?service=' . urlencode($service['title']) . '#booking')) ?>" class="dt-btn dt-btn-accent">
+                        <a href="<?= dt_e(dt_url('contact?service=' . urlencode($service['title']) . '#booking')) ?>" class="dt-btn dt-btn-accent">
                             BOOK THIS STYLE
                         </a>
-                        <a href="<?= dt_e(dt_url('pages/gallery.php?category=' . urlencode($service['filter']))) ?>" class="dt-btn dt-btn-outline-light">
+                        <a href="<?= dt_e(dt_url('gallery?category=' . urlencode($service['filter']))) ?>" class="dt-btn dt-btn-outline-light">
                             SEE PORTFOLIO ↗
                         </a>
                     </div>

@@ -7,4 +7,4 @@ Disallow: /vendor/
 Disallow: /photos-and-videos/
 Disallow: /public/booking-submit.php
 
-Sitemap: https://dimensiontattoo.example/sitemap.xml
+Sitemap: https://dimension-tattoo.onrender.com/sitemap.xml

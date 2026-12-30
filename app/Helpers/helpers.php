@@ -139,20 +139,21 @@ function dt_e(string $value): string
 }
 
 /**
- * Compute relative base prefix (e.g. '' from root, '../' from /pages/).
+ * Compute root-relative app base path (e.g. '' on Render root, '/dimension-tattoo' on XAMPP).
+ * Works cleanly for rewritten URLs like /about, /gallery, /about/, etc.
  */
 function dt_base_path(): string
 {
-    $script = str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? '');
-    if (str_contains($script, '/pages/') || str_contains($script, '/public/')) {
-        return '../';
-    }
-    return '';
+    $script = str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? '/index.php');
+    $dir = str_replace('\\', '/', dirname($script));
+    $dir = preg_replace('#/(pages|public)$#', '', $dir) ?? '';
+    $dir = rtrim($dir, '/');
+    return ($dir === '' || $dir === '.') ? '' : $dir;
 }
 
 function dt_asset(string $path): string
 {
-    return dt_base_path() . ltrim($path, '/');
+    return dt_base_path() . '/' . ltrim($path, '/');
 }
 
 function dt_url(string $path = ''): string
@@ -160,9 +161,9 @@ function dt_url(string $path = ''): string
     $base = dt_base_path();
     $path = ltrim($path, '/');
     if ($path === '') {
-        return $base === '' ? './' : $base;
+        return $base === '' ? '/' : $base . '/';
     }
-    return $base . $path;
+    return $base . '/' . $path;
 }
 
 function dt_canonical_url(string $pagePath = ''): string

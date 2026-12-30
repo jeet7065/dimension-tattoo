@@ -4,7 +4,7 @@ declare(strict_types=1);
 $currentPage = 'gallery';
 $pageTitle = 'Our Work — Dimension Tattoo Portfolio';
 $pageDescription = 'Browse Dimension Tattoo’s full portfolio of realistic, black & grey, fine line, geometric, linework, religious, and minimal tattoos.';
-$canonicalPath = 'pages/gallery.php';
+$canonicalPath = 'gallery';
 
 include dirname(__DIR__) . '/includes/header.php';
 
